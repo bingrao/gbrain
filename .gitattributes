@@ -48,3 +48,11 @@ src/core/schema-migrations/registry.generated.ts linguist-generated=true
 # Slim standalone OpenClaw context-engine bundle: not minified, so Git merges it line by line.
 # On a conflict or a stale result (check:openclaw-plugin), run bun run build:openclaw-plugin.
 plugins/gbrain-context-engine/index.js linguist-generated=true
+
+# Keep source downloads small. Nightly probes import files from test/fixtures.
+/internal export-ignore
+/test/* export-ignore
+/test/fixtures -export-ignore
+/test/fixtures/goldens export-ignore
+/test/fixtures/schema-history export-ignore
+/rust-next export-ignore
